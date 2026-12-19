@@ -2,11 +2,50 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>utm-builder.app</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UTM Builder: Build Campaign Links and See the GA4 Channel Before You Share</title>
+<meta name="description" content="How the free UTM Builder by Ryze AI creates campaign URLs for Google, Meta, TikTok, LinkedIn and email, with GA4 channel checks, macros, QR codes and bulk tagging.">
+<style>body{font-family:Georgia,serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.7;color:#222}h1,h2{font-family:Arial,sans-serif;line-height:1.25}a{color:#2438d6}code{background:#f2f2f2;padding:1px 4px}</style>
 </head>
 <body>
-<h1>utm-builder.app</h1>
-<p>Visit the website to learn more about what it offers and explore its pages and resources.</p>
-<p><a href="https://utm-builder.app/">utm-builder.app</a></p>
+<article>
+<h1>UTM Builder: Build Campaign Links and See the GA4 Channel Before You Share</h1>
+<p>A campaign link looks simple until reporting breaks. One person writes Facebook, another writes fb, a third uses meta, and Google Analytics 4 splits the same channel into several rows or files visits under Unassigned. The free UTM Builder by Ryze AI, at <a href="https://utm-builder.app/">utm-builder.app</a>, builds UTM links in three clicks and shows the GA4 channel of every link before you share it.</p>
+<p>The tool is free, needs no sign-up and runs in your browser. Paste your page, pick a channel, copy the link and see the GA4 channel it lands in. It supports Google Ads, Meta, TikTok, LinkedIn and email links, with platform macros, QR codes, bulk tagging and a link checker built in. For marketers who want clean campaign reporting without hand-typing parameters, that combination is the main appeal.</p>
+<h2>What a UTM Builder Does</h2>
+<p>A UTM link is a normal URL with tracking tags added to the end. Those tags tell GA4 which site, channel and campaign sent each visit. A UTM builder adds the tags correctly, so Google Analytics can tell which ad, email or post sent each person. Typed by hand, tags pick up typos, stray capitals and a second question mark, and each mistake can split or break a report.</p>
+<p>This builder runs fully in the browser, and the homepage says URLs and values typed are never sent to a server. That privacy matters when links contain unreleased campaign names or client pages. A typical result adds source, medium and campaign parameters, such as google, cpc and spring_sale_2026, to the destination page.</p>
+<h2>How It Works</h2>
+<p>First, paste the page people should land on. Its path suggests a campaign name, such as spring_sale for a spring-sale page. Second, pick a channel. Google, Meta, TikTok, LinkedIn or Email fills in source and medium for you, reducing the chance of choosing values GA4 will misclassify. Third, copy the link after seeing the GA4 channel it lands in.</p>
+<p>That third step matters most. Get source or medium wrong and GA4 may file the visit under Unassigned or the wrong channel. Seeing the predicted channel before sharing lets the marketer fix naming while it is still cheap, instead of discovering the problem in next month's report.</p>
+<h2>UTM Parameters, One by One</h2>
+<p>GA4 reads nine utm_ parameters, but five do most of the work. Google says to always set source, medium and campaign. <code>utm_source</code> records who sent the click, such as google, facebook or newsletter. <code>utm_medium</code> records the type of traffic, such as cpc, paid_social or email. <code>utm_campaign</code> records the campaign or promotion, such as spring_sale_2026.</p>
+<p><code>utm_term</code> can record the paid keyword or audience, and <code>utm_content</code> can identify which ad, link or creative was clicked, such as a 15-second video version. The other parameters, including utm_id, utm_source_platform, utm_creative_format and utm_marketing_tactic, sit under All parameters in the builder. The homepage notes Google says the last two are not reported in GA4 yet, so most users should focus on the core five.</p>
+<h2>How GA4 Reads UTM Tags</h2>
+<p>GA4 sorts every tagged visit into a default channel such as Paid Search, Paid Social, Email or Unassigned. Small naming choices change that sorting. Values are case sensitive, so google and Google appear as two sources. A medium counts as paid when it is cpc or ppc, or starts with paid. The source then helps pick the channel: facebook with paid_social lands in Paid Social, while meta with paid_social can land in Paid Other because meta is not on GA4's list of social sources.</p>
+<p>Tag a paid ad as facebook with medium social and GA4 may report it as Organic Social. Mediums such as qr, print or newsletter may match no rule and land in Unassigned. The builder shows the channel next to every link before copying, which turns these hidden rules into a visible check.</p>
+<h2>Naming Rules That Keep Tracking Clean</h2>
+<p>The homepage gives practical naming rules. Lowercase everything, because GA4 stores Facebook and facebook as separate rows; the builder lowercases values by default. Use no spaces and one separator, with spaces becoming underscores by default. Keep a fixed source list: decide once that Meta ads are facebook or instagram and Google Ads is google, and never mix in fb, facebook.com or meta.</p>
+<p>Put detail in campaign and content, not source or medium. Dates, audiences and ad versions belong in utm_campaign, utm_term and utm_content. Place UTMs before the hash symbol in a URL, never after it, because text after the hash is not sent to the server. Never put UTMs on internal links between your own pages, because they can overwrite the visitor's real source.</p>
+<h2>Platform Presets and Macros</h2>
+<p>Each channel preset fills in the source and medium GA4 expects. Turning on platform macros loads the platform's own dynamic values, which the ad platform replaces with real names. Google Ads uses ValueTrack tags, Meta uses campaign name macros, TikTok and LinkedIn use their own formats. The builder never lowercases or encodes a macro, so it reaches the platform as written.</p>
+<p>Copy parameters only gives the part after the question mark for Google Ads Final URL suffix or Meta's URL parameters field. With Google Ads auto-tagging on, UTMs may only be needed if a CRM or another tool requires them. QR codes are also supported for print, packaging, events and offline placements, where typing a long tagged URL is unrealistic.</p>
+<h2>Bulk Tagging and Link Checking</h2>
+<p>For a whole ad sheet or link list, the Bulk mode accepts up to 5,000 URLs, one per line, or a CSV with a url column. Columns such as utm_source or utm_content can override shared values row by row. Every row receives the same checks as a single link, and the result can be downloaded as CSV.</p>
+<p>The Check tab handles links that already exist. It shows parameters, GA4 channel and any problems, and moves UTMs stuck after a hash back where they belong. That is useful when auditing old campaigns or links supplied by partners and influencers.</p>
+<h2>Who It Is For</h2>
+<p>UTM Builder is for marketers, founders, agencies, email teams and anyone sharing campaign links across Google, Meta, TikTok, LinkedIn, email, QR codes or partner placements. It is especially useful for teams that have suffered Unassigned traffic, inconsistent source names or reports split by capitalisation.</p>
+<h2>How to Get Started</h2>
+<p>Paste the destination page into the builder, pick the channel, review the suggested campaign name, adjust term and content if needed, and check the GA4 channel before copying. Agree a fixed source and medium list with your team, use lowercase and one separator, and keep detail in campaign and content. For lists, use Bulk mode; for existing links, use Check mode.</p>
+<h2>Frequently Asked Questions</h2>
+<h3>Which UTM parameters are required?</h3>
+<p>Always set source, medium and campaign. Term and content add useful detail.</p>
+<h3>Are UTM parameters case sensitive?</h3>
+<p>Yes. GA4 treats Facebook and facebook as separate rows, so lowercase everything.</p>
+<h3>Is the builder free and private?</h3>
+<p>Yes. It is free, needs no sign-up and runs in your browser.</p>
+<h2>Conclusion</h2>
+<p>UTM Builder makes campaign links faster to create and safer to share by showing the GA4 channel before copying. Channel presets, macros, QR codes, bulk tagging and link checking cover both single links and large campaign sheets. To build a clean tagged link, visit <a href="https://utm-builder.app/">utm-builder.app</a>, paste your page and pick a channel.</p>
+</article>
 </body>
 </html>
